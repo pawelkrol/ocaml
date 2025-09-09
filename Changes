@@ -6,6 +6,10 @@ OCaml 4.13.1 (01 October 2021)
 - #10661, #10662: fix a bug with classes named "row"
   (Gabriel Scherer, report by Nicolás Ojeda Bär)
 
+- #11763, #11759, #11861, #12509: Use strict prototypes on primitives.
+  (Antonin Décimo, review by Xavier Leroy, David Allsopp and Sébastien
+   Hinderer)
+
 
 OCaml 4.13.0 (24 September 2021)
 --------------------------------
